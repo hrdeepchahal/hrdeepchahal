@@ -33,10 +33,9 @@ I started out as a UI/UX designer, moved into frontend engineering, and now lead
 
 <table align="center">
   <tr>
-    <td align="center" width="170"><h3>8+</h3>years building web products</td>
-    <td align="center" width="170"><h3>5,000+</h3>candidates examined on EduBlock Pro</td>
-    <td align="center" width="170"><h3>4</h3>engineers led</td>
-    <td align="center" width="170"><h3>3</h3>exam modes: CBT, OMR, hybrid</td>
+    <td align="center" width="220"><h3>8+</h3>years building web products</td>
+    <td align="center" width="220"><h3>5,000+</h3>candidates examined on EduBlock Pro</td>
+    <td align="center" width="220"><h3>3</h3>exam modes: CBT, OMR, hybrid</td>
   </tr>
 </table>
 
@@ -79,7 +78,7 @@ I started out as a UI/UX designer, moved into frontend engineering, and now lead
   <tr>
     <td width="33%" valign="top">
       <h3>🎓 EduBlock Pro</h3>
-      <sub><b>Team Lead · 4 engineers</b></sub>
+      <sub><b>Team Lead</b></sub>
       <p>Blockchain-based examination and credential platform covering exam creation, center allocation, candidate verification, results and certificates.</p>
       <ul>
         <li>5,000+ candidates examined in Jammu and Kashmir</li>
@@ -119,7 +118,7 @@ I started out as a UI/UX designer, moved into frontend engineering, and now lead
 ## 🧭 Career path
 
 ```text
-2025 ─ now   Back End Developer & Team Lead     Antier Solutions   EduBlock Pro architecture, team of 4
+2025 ─ now   Back End Developer & Team Lead     Antier Solutions   EduBlock Pro architecture and team lead
 2020 ─ 2025  Frontend Developer                 Antier Solutions   React/Next.js, crypto, NFT and AI products
 2018 ─ 2020  Web Designer & UI/UX Developer     Antier Solutions   Design systems, responsive interfaces
 2018         Web Designer Intern                Antier Solutions   Where it all started
