@@ -1,17 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 150" width="816" height="150" role="img" aria-labelledby="t">
 <title id="t">Thanks for visiting. Drawn by Hardeep Singh Chahal</title>
-<rect width="816" height="150" rx="6" fill="#f6f8fb"/>
-<rect x="12" y="12" width="792" height="126" fill="none" stroke="#2b4c7e" stroke-width="2"/>
-<rect x="18" y="18" width="780" height="114" fill="none" stroke="#2b4c7e" stroke-width="0.8"/>
-<text x="408.0" y="64" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#2b4c7e" text-anchor="middle">Thanks for visiting</text>
-<text x="408.0" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#2b4c7e" text-anchor="middle">Open to talk about NestJS, Web3 and system design</text>
-<line x1="18" y1="104" x2="798" y2="104" stroke="#2b4c7e" stroke-width="1"/>
-<line x1="318" y1="104" x2="318" y2="132" stroke="#2b4c7e" stroke-width="1"/>
-<line x1="568" y1="104" x2="568" y2="132" stroke="#2b4c7e" stroke-width="1"/>
-<text x="30" y="126" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#2b4c7e" fill-opacity="0.75">Drawn by</text>
-<text x="88" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2b4c7e">Hardeep Singh Chahal</text>
-<text x="330" y="126" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#2b4c7e" fill-opacity="0.75">Status</text>
-<text x="380" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2b4c7e">Open to collaborate</text>
-<text x="580" y="126" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#2b4c7e" fill-opacity="0.75">Sheet</text>
-<text x="630" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2b4c7e">End of README</text>
+<style>
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw .5s ease-out forwards}
+.pulse{animation:pulse 2.4s ease-in-out 3.6s infinite}
+@keyframes fade{to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{stroke-opacity:1}50%{stroke-opacity:.25}}
+@media (prefers-reduced-motion:reduce){.fade,.draw,.pulse{animation:none;opacity:1;stroke-dashoffset:0}}
+</style>
+<rect width="816" height="150" rx="6" fill="#0d1117"/>
+<rect x="12" y="12" width="792" height="126" fill="none" stroke="#79a6dc" stroke-width="2"/>
+<rect x="18" y="18" width="780" height="114" fill="none" stroke="#79a6dc" stroke-width="0.8" stroke-opacity="0.7"/>
+<text class="fade" style="animation-delay:0.20s" x="408.0" y="64" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3" text-anchor="middle">Thanks for visiting</text>
+<text class="fade" style="animation-delay:0.70s" x="408.0" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1" text-anchor="middle">Open to talk about NestJS, Web3 and system design</text>
+<line class="draw" style="--len:780px;animation-delay:1s;animation-duration:1.2s" x1="18" y1="104" x2="798" y2="104" stroke="#79a6dc" stroke-width="1"/>
+<line x1="318" y1="104" x2="318" y2="132" stroke="#79a6dc" stroke-width="1"/>
+<line x1="568" y1="104" x2="568" y2="132" stroke="#79a6dc" stroke-width="1"/>
+<g class="fade" style="animation-delay:1.60s"><text x="30" y="126" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1">Drawn by</text><text x="88" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e6edf3">Hardeep Singh Chahal</text></g>
+<g class="fade" style="animation-delay:1.90s"><text x="330" y="126" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1">Status</text><text x="380" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e6edf3">Open to collaborate</text></g>
+<g class="fade" style="animation-delay:2.20s"><text x="580" y="126" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1">Sheet</text><text x="630" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#e6edf3">End of README</text></g>
 </svg>

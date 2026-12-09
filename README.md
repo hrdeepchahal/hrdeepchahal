@@ -85,18 +85,18 @@ I started out as a UI/UX designer, moved into frontend engineering, and now lead
 
 <!-- These cards are generated daily by .github/workflows/profile-summary-cards.yml -->
 <p align="center">
-  <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Profile details" width="100%" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="100%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" width="49%" />
-  <img src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Most commit language" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" width="49%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language" width="49%" />
-  <img src="./profile-summary-card-output/github/4-productive-time.svg" alt="Productive time" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hrdeepchahal&bg_color=f6f8fb&color=2b4c7e&title_color=2b4c7e&line=2b4c7e&point=2b4c7e&area=true&area_color=2b4c7e&hide_border=true&radius=6" alt="Contribution activity graph" width="100%" />
+  <img src="./assets/activity-graph.svg" alt="Contribution activity graph" width="100%" />
 </p>
 
 <br />
