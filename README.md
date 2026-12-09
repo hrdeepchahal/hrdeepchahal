@@ -1,27 +1,29 @@
 <p align="center">
-  <img src="./assets/engineering-drawing.svg" width="100%" alt="Engineering drawing of the EduBlock Pro system, drawn by Hardeep Singh Chahal" />
+  <img src="./assets/omr-answer-sheet.svg" width="100%" alt="Profile answer sheet: Hardeep Singh Chahal, since 2018, path, stack and interests marked in pencil" />
 </p>
 
-I design systems and then build them. Right now that is EduBlock Pro, an exam platform where results and certificates are recorded on a blockchain.
+I lead the backend of EduBlock Pro, a blockchain-backed exam platform at Antier Solutions, Mohali. I started as a UI/UX designer in 2018, so I care how a system is built and how it feels to use.
 
-## Specification
+## Right now
 
-| Part | Detail |
-| --- | --- |
-| Builds | Exam platforms: online CBT, offline OMR and hybrid; 5,000+ candidates in Jammu and Kashmir |
-| Backend | Node.js, NestJS, Express, MySQL, Redis, RabbitMQ |
-| Frontend | React, Next.js, Redux, Angular, Figma |
-| Chain | Hyperledger Fabric, Ethereum, Web3.js, Web3Auth |
-| Delivery | AWS (S3, CloudFront, SES), Jenkins, Turborepo, pnpm workspaces |
-| Open source | [ai-engineering-mcp-servers](https://github.com/hrdeepchahal/ai-engineering-mcp-servers) |
+- Leading EduBlock Pro: 5,000+ candidates examined in Jammu and Kashmir so far
+- Writing MCP servers that keep AI coding assistants on team standards
+- Studying for an MCA at Kurukshetra University
 
-## Revision history
+## Work
 
-| Rev | Year | Change |
-| --- | --- | --- |
-| D | 2025 | Backend and team lead, EduBlock Pro |
-| C | 2020 | Frontend developer: React and Next.js for crypto, NFT and AI products |
-| B | 2018 | Web designer and UI/UX developer |
-| A | 2018 | Web designer intern, Antier Solutions |
+**EduBlock Pro**: exam creation to certificates, with online CBT, offline OMR and hybrid exams, Aadhaar eKYC and face match.
+<br />
+`Node.js` `React` `Turborepo` `RabbitMQ` `Hyperledger Fabric`
+
+**XegaraNFT**: NFT marketplace for tokenized real-world assets, with monthly dividends for holders.
+<br />
+`React` `Web3Auth` `WebSockets`
+
+**[ai-engineering-mcp-servers](https://github.com/hrdeepchahal/ai-engineering-mcp-servers)**: database, NestJS and React/Next.js standards, served to AI coding assistants.
+<br />
+`TypeScript` `MCP SDK` `Zod`
+
+## Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/hrdeep-chahal/) or [hardeepc53@gmail.com](mailto:hardeepc53@gmail.com)
