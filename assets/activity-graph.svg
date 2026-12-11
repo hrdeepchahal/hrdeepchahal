@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 260" width="816" height="260" role="img" aria-labelledby="t">
-<title id="t">69 contributions by hrdeepchahal in the last 60 days</title>
+<title id="t">68 contributions by hrdeepchahal in the last 60 days</title>
 <style>.line{stroke-dasharray:1346;stroke-dashoffset:1346;animation:draw 2.4s ease-out .3s forwards}.fade{opacity:0;animation:fade .8s ease-out 1.8s forwards}@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{to{opacity:1}}@media (prefers-reduced-motion:reduce){.line,.fade{animation:none;stroke-dashoffset:0;opacity:1}}</style>
 <rect width="816" height="260" rx="6" fill="#0d1117"/>
 <rect x="12" y="12" width="792" height="236" fill="none" stroke="#79a6dc" stroke-width="2"/>
 <rect x="18" y="18" width="780" height="224" fill="none" stroke="#79a6dc" stroke-width="0.8" stroke-opacity="0.7"/>
 <text x="64" y="44" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#9198a1">Fig. 2: Contributions, last 60 days</text>
-<text x="780" y="44" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="end">69 total</text>
+<text x="780" y="44" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="end">68 total</text>
 <line x1="64" y1="208.0" x2="780" y2="208.0" stroke="#79a6dc" stroke-opacity="0.5"/>
 <text x="54" y="212.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="end">0</text>
 <line x1="64" y1="172.0" x2="780" y2="172.0" stroke="#79a6dc" stroke-opacity="0.1"/>
@@ -17,29 +17,28 @@
 <line x1="64" y1="64.0" x2="780" y2="64.0" stroke="#79a6dc" stroke-opacity="0.1"/>
 <text x="54" y="68.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="end">20</text>
 <line x1="64.0" y1="208" x2="64.0" y2="213" stroke="#79a6dc" stroke-opacity="0.6"/>
-<text x="64.0" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">12 Oct</text>
+<text x="64.0" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">13 Oct</text>
 <line x1="185.4" y1="208" x2="185.4" y2="213" stroke="#79a6dc" stroke-opacity="0.6"/>
-<text x="185.4" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">22 Oct</text>
+<text x="185.4" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">23 Oct</text>
 <line x1="306.7" y1="208" x2="306.7" y2="213" stroke="#79a6dc" stroke-opacity="0.6"/>
-<text x="306.7" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">01 Nov</text>
+<text x="306.7" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">02 Nov</text>
 <line x1="428.1" y1="208" x2="428.1" y2="213" stroke="#79a6dc" stroke-opacity="0.6"/>
-<text x="428.1" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">11 Nov</text>
+<text x="428.1" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">12 Nov</text>
 <line x1="549.4" y1="208" x2="549.4" y2="213" stroke="#79a6dc" stroke-opacity="0.6"/>
-<text x="549.4" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">21 Nov</text>
+<text x="549.4" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">22 Nov</text>
 <line x1="670.8" y1="208" x2="670.8" y2="213" stroke="#79a6dc" stroke-opacity="0.6"/>
-<text x="670.8" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">01 Dec</text>
-<path class="fade" d="M64,208 L64.0,200.8 L76.1,200.8 L88.3,164.8 L100.4,107.2 L112.5,208.0 L124.7,208.0 L136.8,208.0 L148.9,208.0 L161.1,208.0 L173.2,208.0 L185.4,208.0 L197.5,208.0 L209.6,208.0 L221.8,208.0 L233.9,208.0 L246.0,208.0 L258.2,208.0 L270.3,208.0 L282.4,208.0 L294.6,208.0 L306.7,208.0 L318.8,208.0 L331.0,208.0 L343.1,208.0 L355.3,136.0 L367.4,208.0 L379.5,208.0 L391.7,208.0 L403.8,208.0 L415.9,208.0 L428.1,208.0 L440.2,208.0 L452.3,208.0 L464.5,208.0 L476.6,208.0 L488.7,208.0 L500.9,208.0 L513.0,208.0 L525.2,208.0 L537.3,208.0 L549.4,208.0 L561.6,208.0 L573.7,208.0 L585.8,208.0 L598.0,208.0 L610.1,208.0 L622.2,208.0 L634.4,208.0 L646.5,208.0 L658.6,157.6 L670.8,208.0 L682.9,208.0 L695.1,208.0 L707.2,179.2 L719.3,208.0 L731.5,208.0 L743.6,193.6 L755.7,164.8 L767.9,78.4 L780.0,208.0 L780,208 Z" fill="#79a6dc" fill-opacity="0.12"/>
-<polyline class="line" points="64.0,200.8 76.1,200.8 88.3,164.8 100.4,107.2 112.5,208.0 124.7,208.0 136.8,208.0 148.9,208.0 161.1,208.0 173.2,208.0 185.4,208.0 197.5,208.0 209.6,208.0 221.8,208.0 233.9,208.0 246.0,208.0 258.2,208.0 270.3,208.0 282.4,208.0 294.6,208.0 306.7,208.0 318.8,208.0 331.0,208.0 343.1,208.0 355.3,136.0 367.4,208.0 379.5,208.0 391.7,208.0 403.8,208.0 415.9,208.0 428.1,208.0 440.2,208.0 452.3,208.0 464.5,208.0 476.6,208.0 488.7,208.0 500.9,208.0 513.0,208.0 525.2,208.0 537.3,208.0 549.4,208.0 561.6,208.0 573.7,208.0 585.8,208.0 598.0,208.0 610.1,208.0 622.2,208.0 634.4,208.0 646.5,208.0 658.6,157.6 670.8,208.0 682.9,208.0 695.1,208.0 707.2,179.2 719.3,208.0 731.5,208.0 743.6,193.6 755.7,164.8 767.9,78.4 780.0,208.0" fill="none" stroke="#79a6dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="670.8" y="228" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1" text-anchor="middle">02 Dec</text>
+<path class="fade" d="M64,208 L64.0,200.8 L76.1,164.8 L88.3,107.2 L100.4,208.0 L112.5,208.0 L124.7,208.0 L136.8,208.0 L148.9,208.0 L161.1,208.0 L173.2,208.0 L185.4,208.0 L197.5,208.0 L209.6,208.0 L221.8,208.0 L233.9,208.0 L246.0,208.0 L258.2,208.0 L270.3,208.0 L282.4,208.0 L294.6,208.0 L306.7,208.0 L318.8,208.0 L331.0,208.0 L343.1,136.0 L355.3,208.0 L367.4,208.0 L379.5,208.0 L391.7,208.0 L403.8,208.0 L415.9,208.0 L428.1,208.0 L440.2,208.0 L452.3,208.0 L464.5,208.0 L476.6,208.0 L488.7,208.0 L500.9,208.0 L513.0,208.0 L525.2,208.0 L537.3,208.0 L549.4,208.0 L561.6,208.0 L573.7,208.0 L585.8,208.0 L598.0,208.0 L610.1,208.0 L622.2,208.0 L634.4,208.0 L646.5,157.6 L658.6,208.0 L670.8,208.0 L682.9,208.0 L695.1,179.2 L707.2,208.0 L719.3,208.0 L731.5,193.6 L743.6,164.8 L755.7,78.4 L767.9,208.0 L780.0,208.0 L780,208 Z" fill="#79a6dc" fill-opacity="0.12"/>
+<polyline class="line" points="64.0,200.8 76.1,164.8 88.3,107.2 100.4,208.0 112.5,208.0 124.7,208.0 136.8,208.0 148.9,208.0 161.1,208.0 173.2,208.0 185.4,208.0 197.5,208.0 209.6,208.0 221.8,208.0 233.9,208.0 246.0,208.0 258.2,208.0 270.3,208.0 282.4,208.0 294.6,208.0 306.7,208.0 318.8,208.0 331.0,208.0 343.1,136.0 355.3,208.0 367.4,208.0 379.5,208.0 391.7,208.0 403.8,208.0 415.9,208.0 428.1,208.0 440.2,208.0 452.3,208.0 464.5,208.0 476.6,208.0 488.7,208.0 500.9,208.0 513.0,208.0 525.2,208.0 537.3,208.0 549.4,208.0 561.6,208.0 573.7,208.0 585.8,208.0 598.0,208.0 610.1,208.0 622.2,208.0 634.4,208.0 646.5,157.6 658.6,208.0 670.8,208.0 682.9,208.0 695.1,179.2 707.2,208.0 719.3,208.0 731.5,193.6 743.6,164.8 755.7,78.4 767.9,208.0 780.0,208.0" fill="none" stroke="#79a6dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <g class="fade">
 <circle cx="64.0" cy="200.8" r="2.6" fill="#e6edf3"/>
-<circle cx="76.1" cy="200.8" r="2.6" fill="#e6edf3"/>
-<circle cx="88.3" cy="164.8" r="2.6" fill="#e6edf3"/>
-<circle cx="100.4" cy="107.2" r="2.6" fill="#e6edf3"/>
-<circle cx="355.3" cy="136.0" r="2.6" fill="#e6edf3"/>
-<circle cx="658.6" cy="157.6" r="2.6" fill="#e6edf3"/>
-<circle cx="707.2" cy="179.2" r="2.6" fill="#e6edf3"/>
-<circle cx="743.6" cy="193.6" r="2.6" fill="#e6edf3"/>
-<circle cx="755.7" cy="164.8" r="2.6" fill="#e6edf3"/>
-<circle cx="767.9" cy="78.4" r="2.6" fill="#e6edf3"/>
+<circle cx="76.1" cy="164.8" r="2.6" fill="#e6edf3"/>
+<circle cx="88.3" cy="107.2" r="2.6" fill="#e6edf3"/>
+<circle cx="343.1" cy="136.0" r="2.6" fill="#e6edf3"/>
+<circle cx="646.5" cy="157.6" r="2.6" fill="#e6edf3"/>
+<circle cx="695.1" cy="179.2" r="2.6" fill="#e6edf3"/>
+<circle cx="731.5" cy="193.6" r="2.6" fill="#e6edf3"/>
+<circle cx="743.6" cy="164.8" r="2.6" fill="#e6edf3"/>
+<circle cx="755.7" cy="78.4" r="2.6" fill="#e6edf3"/>
 </g>
 </svg>
